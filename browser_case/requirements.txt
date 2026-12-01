@@ -1,0 +1,2 @@
+playwright==1.65.2
+gui-harvest @ git+https://github.com/GaryYang12345/GUI-HARVEST.git@8e64847c1b76fcd32355b64518e269f9780840ec

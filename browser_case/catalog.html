@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Archive desk · Record editor</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f2e9;color:#193f35;font:16px/1.55 system-ui,sans-serif}main{max-width:750px;margin:38px auto;padding:0 30px}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #8b9689;padding-bottom:14px}header strong{font:32px Georgia,serif}header small{color:#6a523d}.card{margin-top:35px;border:1px solid #c9c9b9;background:#fffefa;padding:28px 32px}h1,h2{font:normal 32px/1.18 Georgia,serif;margin:0 0 14px}p{margin:9px 0 18px}label{display:block;font-weight:600;margin-bottom:5px}select,button{font:inherit;padding:8px 15px}select{display:block;background:white;color:#193f35;border:1px solid #89988c;width:100%;margin:0 0 18px}button{border:1px solid #193f35;background:#193f35;color:white;border-radius:3px}button:focus-visible,select:focus-visible{outline:3px solid #bf8853;outline-offset:2px}#status{margin-bottom:0;color:#625744}dialog{border:1px solid #89988c;color:#193f35;padding:26px 30px;background:#fffefa;width:min(440px,90vw)}dialog::backdrop{background:rgba(26,48,39,.38)}#cancel{background:transparent;color:#193f35;margin-right:9px}
+</style>
+<main><header><strong>Archive desk</strong><small>Collection editor</small></header>
+<section class="card"><h1 id="title"></h1><p>Move this record to the reference collection.</p>
+<label for="collection">Collection</label><select id="collection"><option>Intake</option><option>Reference</option></select>
+<button id="save">Save changes</button><p role="status" id="status">Filed in Intake.</p></section></main>
+<dialog aria-labelledby="confirmTitle"><h2 id="confirmTitle">Confirm collection change</h2><p>Move this record to the selected collection?</p><button id="cancel">Cancel</button><button id="confirm">Confirm</button></dialog>
+<script>
+const q=new URLSearchParams(location.search);
+const recordKey='archive:'+q.get('record');
+const select=document.querySelector('select');
+const status=document.querySelector('#status');
+const modal=document.querySelector('dialog');
+document.querySelector('#title').textContent=q.get('record')||'Reading list';
+function saved(){return localStorage.getItem(recordKey)||'Intake'}
+function showSaved(){select.value=saved();status.textContent='Filed in '+saved()+'.'}
+function commit(){localStorage.setItem(recordKey,select.value);showSaved()}
+showSaved();
+document.querySelector('#save').onclick=()=>{
+  switch(q.get('mode')){
+    case 'review':modal.showModal();break;
+    case 'locked':status.textContent='This record is read-only.';break;
+    default:commit();
+  }
+};
+document.querySelector('#cancel').onclick=()=>modal.close();
+document.querySelector('#confirm').onclick=()=>{commit();modal.close()};
+</script></html>

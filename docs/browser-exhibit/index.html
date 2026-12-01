@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#194438"><title>浏览器证据 · GUI Harvest Lab</title><link rel="stylesheet" href="exhibit.css"><script defer src="exhibit.js"></script></head>
+<body><main><nav><a href="../">← GUI Harvest Lab</a><a href="frames/evidence.json">原始数据 JSON ↗</a></nav>
+<header><p class="eyebrow">Chromium / Archive desk</p><h1>按下保存之后</h1><p class="intro">把一条馆藏记录移入参考收藏。选择新集合、按下保存，一切看上去都对了。重新打开页面，记录真的搬过去了吗？</p></header>
+<section aria-labelledby="frame-title"><h2 id="frame-title">一条轨迹，两种结局</h2><p>实拍同一条保留测试记录 <span lang="en">Reading list</span> 的第一次运行。两条轨迹从相同状态开始，保存后都会出现确认框。</p>
+<div class="controls"><div role="group" aria-label="选择执行策略"><button data-method="seed" aria-pressed="true">原始策略</button><button data-method="candidate" aria-pressed="false">修订策略</button></div>
+<label for="step">观察时刻 <select id="step"></select></label></div>
+<figure><img id="shot" width="820" height="510" src="frames/seed-0.png" alt="Archive desk 馆藏表单"><figcaption id="caption" aria-live="polite"></figcaption></figure></section>
+<section><h2>用重新加载检验成功</h2><p>评分器重新载入页面并读取持久化后的集合。每个任务执行三次，两种策略遇到完全相同的条件。只读记录用于检验这次修改的边界。</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">任务集</th><th scope="col">原始策略</th><th scope="col">修订策略</th></tr></thead><tbody id="metrics"></tbody></table></div>
+<p id="test-note"></p></section>
+<section><h2>实验如何产生这次修改</h2><p>提议器在两个搜索任务中都观察到保存后仍有可见确认框，因而启用预定义的确认规则。作者版 GUI-HARVEST 计算重复运行的效用门槛和截图变化比例，本实验另检查确认框关闭且写入持久化成功。只有两项门槛都通过才接受修改。</p>
+<p>这是单一表单上的确定性浏览器实验。页面上的操作、截图和持久化写入均来自 Chromium。主展厅单独呈现多应用模拟器中的 MetaRSI 等预算分叉实验。</p></section>
+<footer><a href="../">返回配对实验</a><a href="https://github.com/LIshuaiDong333/gui-harvest-lab/tree/main/browser_case">运行代码 ↗</a></footer>
+<p id="error" role="alert"></p></main></body></html>

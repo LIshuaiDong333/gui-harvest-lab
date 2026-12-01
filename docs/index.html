@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ee">
+  <meta name="description" content="GUI-HARVEST 与 MetaRSI 的机制复现实验。配对比较两个改进器，并逐步查看桌面任务的执行证据。">
+  <title>GUI Harvest Lab · The Improvement Ledger</title>
+  <link rel="stylesheet" href="ledger.css">
+  <script src="ledger.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#results">跳至配对结果</a>
+<header class="shell mast">
+  <a class="brand" href="https://github.com/LIshuaiDong333" lang="en"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span> LIshuaiDong333</a>
+  <nav aria-label="主要导航"><a href="#results">配对结果</a><a href="#reader">轨迹回放</a><a class="repo-link" href="https://github.com/LIshuaiDong333/gui-harvest-lab" lang="en">GitHub <span aria-hidden="true">↗</span></a></nav>
+</header>
+<main class="shell">
+  <section class="lead" aria-labelledby="title">
+    <div class="intro">
+      <p class="overline" lang="en">GUI-HARVEST <span>×</span> MetaRSI</p>
+      <h1 id="title" lang="en">GUI Harvest <em>Lab.</em></h1>
+      <p class="intro-text">当桌面智能体从一次失败中修改自己的执行规则，下一次还能改得更好吗？从同一代系统出发，逐步对照两条改进路径。</p>
+      <div class="lead-actions"><a class="button" href="#reader">打开轨迹回放 <span aria-hidden="true">↓</span></a><a class="line-link" href="browser-exhibit/">Chromium 实景案例 <span aria-hidden="true">↗</span></a></div>
+    </div>
+    <figure class="plate" aria-labelledby="plate-title">
+      <div class="plate-head"><span lang="en">The Improvement Ledger</span><span class="plate-key">配对实验</span></div>
+      <h2 id="plate-title">每个种子的留出成功率</h2>
+      <div class="legend"><span><i class="dot old"></i>原版改进器</span><span><i class="dot new"></i>更新改进器</span></div>
+      <canvas id="plot" role="img" aria-label="逐种子比较原版与更新改进器的成功率。详细数值可在下方配对明细中查阅。"></canvas>
+      <div class="mean"><span>更新组平均差值</span><strong id="mean">—</strong><span>个百分点</span></div>
+      <figcaption><span class="small-line"></span>同一行中的两个点来自同一随机种子。<a href="#seed-details">明细 ↓</a></figcaption>
+    </figure>
+  </section>
+  <p id="load-state" class="notice" role="status">正在读取实验结果…</p>
+  <section id="results" class="section" aria-labelledby="results-title">
+    <div class="section-head"><div><p class="overline" lang="en">Paired evaluation</p><h2 id="results-title">同起点，等预算</h2></div><a class="line-link" href="data/report.json">实验数据 <span aria-hidden="true">↗</span></a></div>
+    <p class="section-note">两条分支继承同一个第一代执行器，并获得相同的修改提案额度。成功率在留出的任务上统计。</p>
+    <div class="columns">
+      <div class="table-scroll"><table id="arms-table"><caption>四种条件的留出表现</caption><thead><tr><th scope="col">实验条件</th><th scope="col">成功 / 总次数</th><th scope="col">成功率</th><th scope="col">动作数</th><th scope="col">重复无效操作</th></tr></thead><tbody></tbody></table></div>
+      <aside class="budget"><h3>每分支实验预算</h3><dl><div><dt>修改提案</dt><dd id="proposals">—</dd></div><div><dt>诊断运行次数</dt><dd id="diagnosis">—</dd></div><div><dt>验证运行次数</dt><dd id="validation">—</dd></div><div><dt>单次任务动作上限</dt><dd id="cap">—</dd></div><div><dt>每项任务重复次数</dt><dd id="repeats">—</dd></div></dl></aside>
+    </div>
+    <details id="seed-details"><summary>查看每个种子的配对明细</summary><div class="table-scroll"><table id="seeds-table"><caption class="sr-only">在同样起点和预算下各随机种子的成功率及差值</caption><thead><tr><th scope="col">种子</th><th scope="col">原版改进器</th><th scope="col">更新改进器</th><th scope="col">差值（百分点）</th></tr></thead><tbody></tbody></table></div></details>
+    <details id="audit"><summary>检查规则修改与验证结果</summary><div class="audit-filter"><label for="proposal-seed">选择种子</label><select id="proposal-seed"></select><span id="start-id"></span></div><div class="table-scroll"><table id="proposals-table"><caption class="sr-only">各提案的跨任务证据、修改、验证和采纳决定</caption><thead><tr><th scope="col">改进器</th><th scope="col">失败信号 → 修改</th><th scope="col">证据涉及任务</th><th scope="col">修复 / 退步</th><th scope="col">验证决定</th></tr></thead><tbody></tbody></table></div></details>
+  </section>
+  <section id="reader" class="section" aria-labelledby="trace-title">
+    <div class="section-head"><div><p class="overline" lang="en">Trace reader</p><h2 id="trace-title">逐步检查一次执行</h2></div></div>
+    <p class="section-note">从留出样本中选取具有代表性的执行。切换同一任务的实验条件，观察动作意图、界面前后状态及检测到的信号。</p>
+    <div class="reader">
+      <aside class="filters">
+        <label>场景<select id="case"></select></label>
+        <label>种子 / 重复编号<select id="instance"></select></label>
+        <label>实验条件<select id="arm"></select></label>
+        <div id="trace-outcome" aria-live="polite" class="outcome">—</div>
+        <p id="selection"></p>
+      </aside>
+      <div class="evidence">
+        <div class="playback"><h3>动作证据</h3><div><button id="prev" type="button" aria-label="上一步">←</button><span id="index" aria-live="polite">—</span><button id="next" type="button" aria-label="下一步">→</button></div></div>
+        <div class="action"><b id="action">—</b><p id="intent"></p></div>
+        <div class="states"><div><h4><i class="ring"></i>动作前</h4><div id="before"></div></div><div><h4><i class="solid"></i>动作后</h4><div id="after"></div></div></div>
+        <div id="signal" class="signal" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+  <section class="section references" aria-labelledby="methods-title">
+    <div><p class="overline" lang="en">Method notes</p><h2 id="methods-title">两种机制，一次对照</h2></div>
+    <div class="reference-body"><p>主实验在可执行的桌面状态机中反复运行任务，从失败证据生成执行规则修改，再在独立的验证任务上判断是否保留。配对分支用于检验修改规则本身产生的差异。</p><p>图表展示本仓库的小规模实验结果。独立的 Chromium 案例提供浏览器截图与作者工具输出，可对照阅读。</p>
+      <div class="reference-links"><a href="browser-exhibit/">浏览器证据 ↗</a><a href="https://arxiv.org/abs/2610.00948" lang="en">GUI-HARVEST ↗</a><a href="https://arxiv.org/html/2609.06396v2" lang="en">MetaRSI ↗</a></div>
+    </div>
+  </section>
+</main>
+<footer class="shell"><span lang="en">GUI Harvest Lab</span><a href="#title">返回顶部 ↑</a></footer>
+</body>
+</html>

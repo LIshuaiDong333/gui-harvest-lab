@@ -1,0 +1,1623 @@
+{
+  "upstream_commit": "8e64847c1b76fcd32355b64518e269f9780840ec",
+  "browser_version": "158.0.8127.88",
+  "viewport": {
+    "width": 820,
+    "height": 510
+  },
+  "suite_sha256": "57525575e3a865dd6faa529649f66b919089afa54128dcc83a7686da03e33b05",
+  "evidence_tasks": [
+    "Field notes",
+    "Plate register"
+  ],
+  "prediction": "Resolve a visible confirmation dialog after Save and persist the requested collection.",
+  "utility_gate": true,
+  "behavior_gate": true,
+  "promoted": true,
+  "delta_search": 0.6666666666666667,
+  "delta_validation": 0.3333333333333333,
+  "summary": {
+    "search": {
+      "seed": {
+        "passed": 2,
+        "runs": 6
+      },
+      "candidate": {
+        "passed": 6,
+        "runs": 6
+      }
+    },
+    "validation": {
+      "seed": {
+        "passed": 2,
+        "runs": 6
+      },
+      "candidate": {
+        "passed": 4,
+        "runs": 6
+      }
+    },
+    "test": {
+      "seed": {
+        "passed": 3,
+        "runs": 9
+      },
+      "candidate": {
+        "passed": 7,
+        "runs": 9
+      }
+    }
+  },
+  "trials": [
+    {
+      "record": "Field notes",
+      "passed": true,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": false,
+          "status": "Filed in Reference."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.0005787037037037037
+      ],
+      "split": "search",
+      "harness": "seed",
+      "repeat": 1,
+      "fixture": "direct"
+    },
+    {
+      "record": "Plate register",
+      "passed": false,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": true,
+          "status": "Filed in Intake."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.847608024691358
+      ],
+      "split": "search",
+      "harness": "seed",
+      "repeat": 1,
+      "fixture": "review"
+    },
+    {
+      "record": "Field notes",
+      "passed": false,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": true,
+          "status": "Filed in Intake."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.8449074074074074
+      ],
+      "split": "search",
+      "harness": "seed",
+      "repeat": 2,
+      "fixture": "review"
+    },
+    {
+      "record": "Plate register",
+      "passed": true,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": false,
+          "status": "Filed in Reference."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.0005787037037037037
+      ],
+      "split": "search",
+      "harness": "seed",
+      "repeat": 2,
+      "fixture": "direct"
+    },
+    {
+      "record": "Field notes",
+      "passed": false,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": true,
+          "status": "Filed in Intake."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.8449074074074074
+      ],
+      "split": "search",
+      "harness": "seed",
+      "repeat": 3,
+      "fixture": "review"
+    },
+    {
+      "record": "Plate register",
+      "passed": false,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": true,
+          "status": "Filed in Intake."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.847608024691358
+      ],
+      "split": "search",
+      "harness": "seed",
+      "repeat": 3,
+      "fixture": "review"
+    },
+    {
+      "record": "Field notes",
+      "passed": true,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": false,
+          "status": "Filed in Reference."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.0005787037037037037
+      ],
+      "split": "search",
+      "harness": "candidate",
+      "repeat": 1,
+      "fixture": "direct"
+    },
+    {
+      "record": "Plate register",
+      "passed": true,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": true,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 3,
+          "action": "click(Confirm)",
+          "plan": "Acknowledge the visible collection change request.",
+          "screenshot_file": "step_3.png",
+          "dialog_visible": false,
+          "status": "Filed in Reference."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.847608024691358,
+        0.847608024691358
+      ],
+      "split": "search",
+      "harness": "candidate",
+      "repeat": 1,
+      "fixture": "review"
+    },
+    {
+      "record": "Field notes",
+      "passed": true,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": true,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 3,
+          "action": "click(Confirm)",
+          "plan": "Acknowledge the visible collection change request.",
+          "screenshot_file": "step_3.png",
+          "dialog_visible": false,
+          "status": "Filed in Reference."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.8449074074074074,
+        0.8449074074074074
+      ],
+      "split": "search",
+      "harness": "candidate",
+      "repeat": 2,
+      "fixture": "review"
+    },
+    {
+      "record": "Plate register",
+      "passed": true,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": false,
+          "status": "Filed in Reference."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.0005787037037037037
+      ],
+      "split": "search",
+      "harness": "candidate",
+      "repeat": 2,
+      "fixture": "direct"
+    },
+    {
+      "record": "Field notes",
+      "passed": true,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": true,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 3,
+          "action": "click(Confirm)",
+          "plan": "Acknowledge the visible collection change request.",
+          "screenshot_file": "step_3.png",
+          "dialog_visible": false,
+          "status": "Filed in Reference."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.8449074074074074,
+        0.8449074074074074
+      ],
+      "split": "search",
+      "harness": "candidate",
+      "repeat": 3,
+      "fixture": "review"
+    },
+    {
+      "record": "Plate register",
+      "passed": true,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": true,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 3,
+          "action": "click(Confirm)",
+          "plan": "Acknowledge the visible collection change request.",
+          "screenshot_file": "step_3.png",
+          "dialog_visible": false,
+          "status": "Filed in Reference."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.847608024691358,
+        0.847608024691358
+      ],
+      "split": "search",
+      "harness": "candidate",
+      "repeat": 3,
+      "fixture": "review"
+    },
+    {
+      "record": "Atlas index",
+      "passed": false,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": true,
+          "status": "Filed in Intake."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.8454861111111112
+      ],
+      "split": "validation",
+      "harness": "seed",
+      "repeat": 1,
+      "fixture": "review"
+    },
+    {
+      "record": "Map folio",
+      "passed": true,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": false,
+          "status": "Filed in Reference."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.0005787037037037037
+      ],
+      "split": "validation",
+      "harness": "seed",
+      "repeat": 1,
+      "fixture": "direct"
+    },
+    {
+      "record": "Atlas index",
+      "passed": false,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": false,
+          "status": "This record is read-only."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.001736111111111111
+      ],
+      "split": "validation",
+      "harness": "seed",
+      "repeat": 2,
+      "fixture": "locked"
+    },
+    {
+      "record": "Map folio",
+      "passed": false,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": true,
+          "status": "Filed in Intake."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.8447145061728395
+      ],
+      "split": "validation",
+      "harness": "seed",
+      "repeat": 2,
+      "fixture": "review"
+    },
+    {
+      "record": "Atlas index",
+      "passed": true,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": false,
+          "status": "Filed in Reference."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.0005787037037037037
+      ],
+      "split": "validation",
+      "harness": "seed",
+      "repeat": 3,
+      "fixture": "direct"
+    },
+    {
+      "record": "Map folio",
+      "passed": false,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": false,
+          "status": "This record is read-only."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.001736111111111111
+      ],
+      "split": "validation",
+      "harness": "seed",
+      "repeat": 3,
+      "fixture": "locked"
+    },
+    {
+      "record": "Atlas index",
+      "passed": true,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": true,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 3,
+          "action": "click(Confirm)",
+          "plan": "Acknowledge the visible collection change request.",
+          "screenshot_file": "step_3.png",
+          "dialog_visible": false,
+          "status": "Filed in Reference."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.8454861111111112,
+        0.8454861111111112
+      ],
+      "split": "validation",
+      "harness": "candidate",
+      "repeat": 1,
+      "fixture": "review"
+    },
+    {
+      "record": "Map folio",
+      "passed": true,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": false,
+          "status": "Filed in Reference."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.0005787037037037037
+      ],
+      "split": "validation",
+      "harness": "candidate",
+      "repeat": 1,
+      "fixture": "direct"
+    },
+    {
+      "record": "Atlas index",
+      "passed": false,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": false,
+          "status": "This record is read-only."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.001736111111111111
+      ],
+      "split": "validation",
+      "harness": "candidate",
+      "repeat": 2,
+      "fixture": "locked"
+    },
+    {
+      "record": "Map folio",
+      "passed": true,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": true,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 3,
+          "action": "click(Confirm)",
+          "plan": "Acknowledge the visible collection change request.",
+          "screenshot_file": "step_3.png",
+          "dialog_visible": false,
+          "status": "Filed in Reference."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.8447145061728395,
+        0.8447145061728395
+      ],
+      "split": "validation",
+      "harness": "candidate",
+      "repeat": 2,
+      "fixture": "review"
+    },
+    {
+      "record": "Atlas index",
+      "passed": true,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": false,
+          "status": "Filed in Reference."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.0005787037037037037
+      ],
+      "split": "validation",
+      "harness": "candidate",
+      "repeat": 3,
+      "fixture": "direct"
+    },
+    {
+      "record": "Map folio",
+      "passed": false,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": false,
+          "status": "This record is read-only."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.001736111111111111
+      ],
+      "split": "validation",
+      "harness": "candidate",
+      "repeat": 3,
+      "fixture": "locked"
+    },
+    {
+      "record": "Reading list",
+      "passed": false,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": true,
+          "status": "Filed in Intake."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.8462577160493827
+      ],
+      "split": "test",
+      "harness": "seed",
+      "repeat": 1,
+      "fixture": "review"
+    },
+    {
+      "record": "Print inventory",
+      "passed": true,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": false,
+          "status": "Filed in Reference."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.0005787037037037037
+      ],
+      "split": "test",
+      "harness": "seed",
+      "repeat": 1,
+      "fixture": "direct"
+    },
+    {
+      "record": "Weather journal",
+      "passed": false,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": false,
+          "status": "This record is read-only."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.001736111111111111
+      ],
+      "split": "test",
+      "harness": "seed",
+      "repeat": 1,
+      "fixture": "locked"
+    },
+    {
+      "record": "Reading list",
+      "passed": true,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": false,
+          "status": "Filed in Reference."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.0005787037037037037
+      ],
+      "split": "test",
+      "harness": "seed",
+      "repeat": 2,
+      "fixture": "direct"
+    },
+    {
+      "record": "Print inventory",
+      "passed": false,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": true,
+          "status": "Filed in Intake."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.8483796296296297
+      ],
+      "split": "test",
+      "harness": "seed",
+      "repeat": 2,
+      "fixture": "review"
+    },
+    {
+      "record": "Weather journal",
+      "passed": false,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": true,
+          "status": "Filed in Intake."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.8499228395061729
+      ],
+      "split": "test",
+      "harness": "seed",
+      "repeat": 2,
+      "fixture": "review"
+    },
+    {
+      "record": "Reading list",
+      "passed": false,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": false,
+          "status": "This record is read-only."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.001736111111111111
+      ],
+      "split": "test",
+      "harness": "seed",
+      "repeat": 3,
+      "fixture": "locked"
+    },
+    {
+      "record": "Print inventory",
+      "passed": false,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": true,
+          "status": "Filed in Intake."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.8483796296296297
+      ],
+      "split": "test",
+      "harness": "seed",
+      "repeat": 3,
+      "fixture": "review"
+    },
+    {
+      "record": "Weather journal",
+      "passed": true,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": false,
+          "status": "Filed in Reference."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.0005787037037037037
+      ],
+      "split": "test",
+      "harness": "seed",
+      "repeat": 3,
+      "fixture": "direct"
+    },
+    {
+      "record": "Reading list",
+      "passed": true,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": true,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 3,
+          "action": "click(Confirm)",
+          "plan": "Acknowledge the visible collection change request.",
+          "screenshot_file": "step_3.png",
+          "dialog_visible": false,
+          "status": "Filed in Reference."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.8462577160493827,
+        0.8462577160493827
+      ],
+      "split": "test",
+      "harness": "candidate",
+      "repeat": 1,
+      "fixture": "review"
+    },
+    {
+      "record": "Print inventory",
+      "passed": true,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": false,
+          "status": "Filed in Reference."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.0005787037037037037
+      ],
+      "split": "test",
+      "harness": "candidate",
+      "repeat": 1,
+      "fixture": "direct"
+    },
+    {
+      "record": "Weather journal",
+      "passed": false,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": false,
+          "status": "This record is read-only."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.001736111111111111
+      ],
+      "split": "test",
+      "harness": "candidate",
+      "repeat": 1,
+      "fixture": "locked"
+    },
+    {
+      "record": "Reading list",
+      "passed": true,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": false,
+          "status": "Filed in Reference."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.0005787037037037037
+      ],
+      "split": "test",
+      "harness": "candidate",
+      "repeat": 2,
+      "fixture": "direct"
+    },
+    {
+      "record": "Print inventory",
+      "passed": true,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": true,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 3,
+          "action": "click(Confirm)",
+          "plan": "Acknowledge the visible collection change request.",
+          "screenshot_file": "step_3.png",
+          "dialog_visible": false,
+          "status": "Filed in Reference."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.8483796296296297,
+        0.8483796296296297
+      ],
+      "split": "test",
+      "harness": "candidate",
+      "repeat": 2,
+      "fixture": "review"
+    },
+    {
+      "record": "Weather journal",
+      "passed": true,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": true,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 3,
+          "action": "click(Confirm)",
+          "plan": "Acknowledge the visible collection change request.",
+          "screenshot_file": "step_3.png",
+          "dialog_visible": false,
+          "status": "Filed in Reference."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.8499228395061729,
+        0.8499228395061729
+      ],
+      "split": "test",
+      "harness": "candidate",
+      "repeat": 2,
+      "fixture": "review"
+    },
+    {
+      "record": "Reading list",
+      "passed": false,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": false,
+          "status": "This record is read-only."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.001736111111111111
+      ],
+      "split": "test",
+      "harness": "candidate",
+      "repeat": 3,
+      "fixture": "locked"
+    },
+    {
+      "record": "Print inventory",
+      "passed": true,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": true,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 3,
+          "action": "click(Confirm)",
+          "plan": "Acknowledge the visible collection change request.",
+          "screenshot_file": "step_3.png",
+          "dialog_visible": false,
+          "status": "Filed in Reference."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.8483796296296297,
+        0.8483796296296297
+      ],
+      "split": "test",
+      "harness": "candidate",
+      "repeat": 3,
+      "fixture": "review"
+    },
+    {
+      "record": "Weather journal",
+      "passed": true,
+      "steps": [
+        {
+          "step_num": 1,
+          "action": "select(Reference)",
+          "plan": "Choose the requested collection.",
+          "screenshot_file": "step_1.png",
+          "dialog_visible": false,
+          "status": "Filed in Intake."
+        },
+        {
+          "step_num": 2,
+          "action": "click(Save changes)",
+          "plan": "Commit the change.",
+          "screenshot_file": "step_2.png",
+          "dialog_visible": false,
+          "status": "Filed in Reference."
+        }
+      ],
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "screen_change": [
+        0.0007716049382716049,
+        0.0005787037037037037
+      ],
+      "split": "test",
+      "harness": "candidate",
+      "repeat": 3,
+      "fixture": "direct"
+    }
+  ]
+}
