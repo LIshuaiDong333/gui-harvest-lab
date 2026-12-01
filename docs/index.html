@@ -8,6 +8,7 @@
   <title>GUI Harvest Lab · The Improvement Ledger</title>
   <link rel="stylesheet" href="ledger.css">
   <script src="ledger.js" defer></script>
+  <script src="promotion-floor.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#results">跳至配对结果</a>
@@ -22,6 +23,7 @@
       <h1 id="title" lang="en">GUI Harvest <em>Lab.</em></h1>
       <p class="intro-text">当桌面智能体从一次失败中修改自己的执行规则，下一次还能改得更好吗？从同一代系统出发，逐步对照两条改进路径。</p>
       <div class="lead-actions"><a class="button" href="#reader">打开轨迹回放 <span aria-hidden="true">↓</span></a><a class="line-link" href="browser-exhibit/">Chromium 实景案例 <span aria-hidden="true">↗</span></a></div>
+      <a class="line-link" href="#promotion-floor">比较规则发布门槛 ↓</a>
     </div>
     <figure class="plate" aria-labelledby="plate-title">
       <div class="plate-head"><span lang="en">The Improvement Ledger</span><span class="plate-key">配对实验</span></div>
@@ -61,6 +63,14 @@
         <div id="signal" class="signal" aria-live="polite"></div>
       </div>
     </div>
+  </section>
+  <section id="promotion-floor" class="section" aria-labelledby="floor-title">
+    <div class="section-head"><div><p class="overline" lang="en">Promotion policy</p><h2 id="floor-title">修好多少次，才发布这条规则？</h2></div><a href="data/promotion-floor.json">重放数据 ↗</a></div>
+    <p class="section-note">从同一个第一代执行器和已更新的提案顺序出发。每个候选必须通过既有验证检查，并在 60 次验证运行中修好指定数量的失败。每次采纳或回滚之后，重新生成下一次提案。所有分支冻结后才运行留出测试。</p>
+    <div class="audit-filter"><label for="floor-choice">至少修复</label><select id="floor-choice"><option>1</option><option selected>4</option><option>8</option><option>12</option></select><label for="floor-seed">种子</label><select id="floor-seed"><option value="all">全部种子</option></select></div>
+    <p class="section-note" id="floor-impact" role="status">正在读取门槛重放…</p>
+    <div class="table-scroll"><table><caption>与至少修复 1 次的原发布门槛配对比较</caption><thead><tr><th>种子</th><th>采纳提案</th><th>留出成功</th><th>新增成功</th><th>失去成功</th></tr></thead><tbody id="floor-rows"></tbody></table></div>
+    <details><summary>查看各次提案及验证决定</summary><div class="table-scroll"><table><thead><tr><th>种子 / 轮次</th><th>候选规则</th><th>验证修复</th><th>验证退步</th><th>决定</th></tr></thead><tbody id="floor-decisions"></tbody></table></div></details>
   </section>
   <section class="section references" aria-labelledby="methods-title">
     <div><p class="overline" lang="en">Method notes</p><h2 id="methods-title">两种机制，一次对照</h2></div>

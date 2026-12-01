@@ -88,7 +88,9 @@ def calibrate(train, valid):
                                  "validation_episodes": len(previous) * (len(STYLES) + 1)}
 
 
-def improve(start, priorities, train, valid):
+def improve(start, priorities, train, valid, *, min_repairs=1):
+    if min_repairs < 1:
+        raise ValueError("The promotion floor must be positive")
     current = dict(start)
     tried = set()
     log = []
@@ -106,6 +108,7 @@ def improve(start, priorities, train, valid):
             row, style = options[0]
             signal = row["signal"]
             trial, child, measured = score_edit(signal, style, current, valid, prior)
+            trial["passed_gates"] = trial["passed_gates"] and trial["repaired"] >= min_repairs
             tried.add((signal, style))
             if trial["passed_gates"]:
                 current = child
