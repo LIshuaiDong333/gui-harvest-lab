@@ -1,0 +1,38 @@
+name: Reproduce experiments
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  experiments:
+    name: Unit tests and published results
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Recompute paired experiment
+        run: python -m harvest_lab --check
+      - name: Recompute promotion thresholds
+        run: python -m harvest_lab.promotion_floor --check
+      - name: Recalculate Appendix B scores
+        run: python paper_tables/check.py
+
+  browser:
+    name: Replay Chromium trials
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r browser_case/requirements.txt
+      - run: python -m playwright install --with-deps chromium
+      - run: python browser_case/replay.py --out replays/browser
+      - run: python browser_case/check_replay.py replays/browser/evidence.json
