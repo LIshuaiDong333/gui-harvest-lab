@@ -1,5 +1,7 @@
 # GUI Harvest Lab
 
+[![复算状态](https://github.com/LIshuaiDong333/gui-harvest-lab/actions/workflows/reproduce.yml/badge.svg?branch=main)](https://github.com/LIshuaiDong333/gui-harvest-lab/actions/workflows/reproduce.yml) · [引用本软件](CITATION.cff)
+
 在同一套桌面操作规则上做两次改进。第一次修好了一批失败任务，下一轮究竟是沿用原来的改进器更好，还是让它继承上一次选规则的经验更好？
 
 **[打开交互实验](https://lishuaidong333.github.io/gui-harvest-lab/)**　·　[看一次真实的浏览器失败](https://lishuaidong333.github.io/gui-harvest-lab/browser-exhibit/)　·　[实验协议与数据格式](docs/method.md)
@@ -37,6 +39,7 @@
 
 ```sh
 python -m harvest_lab --check
+python -m harvest_lab.promotion_floor --check
 python -m unittest discover -s tests -v
 python paper_tables/check.py
 python -m http.server 8000 --bind 127.0.0.1 --directory docs
@@ -45,6 +48,10 @@ python -m http.server 8000 --bind 127.0.0.1 --directory docs
 第一条命令重新计算整份报告并逐字节核对。最后一条命令启动展厅，在浏览器打开 `http://127.0.0.1:8000`。也可用 `python -m harvest_lab --seeds 101 202 --output replays/new-seeds.json` 在新种子上重做实验。
 
 ## 论文结果与复现范围
+
+每次推送和拉取请求都会触发自动检查。两个 `--check` 命令逐字节核对主实验和门槛实验的 JSON。独立的 Chromium 作业重跑全部浏览器试验，核对逐次动作、持久化结果与采纳决策。不同平台的截图允许有渲染差异。[浏览器复验步骤](browser_case/README.md)
+
+引用本仓库的代码或数据时，可使用 GitHub 的 **Cite this repository** 导出本版本的软件引用。引用原方法时，请同时注明下列对应论文。
 
 - **GUI-HARVEST** 的论文实验使用冻结的多模态模型和 OSWorld-Verified。我们从附录 B 表 4 的搜索、验证、测试分数，按 80、80、201 个任务加权重算六个基座优化前后的 12 个全套分数。重算值和作者发表值的最大差异是 **0.007 个百分点**。这是对公开表格的独立计算。仓库中的浏览器和状态机结果来自另外两套实际运行。[原论文](https://arxiv.org/html/2610.00948v1) · [表格输入](paper_tables/appendix_b.csv) · [作者实现与原规模运行说明](https://github.com/GaryYang12345/GUI-HARVEST/tree/8e64847c1b76fcd32355b64518e269f9780840ec)
 - **MetaRSI / RSI²** 在相同起点与预算下比较原始和元更新的改进器。本仓库复现这个分叉对照，用确定性动作提案器和桌面状态代替模型训练、视觉推理及论文中的四项基准。基座推理 token 成本和 OSWorld 端到端成功率均未在本实验中测量。[原论文第 5.4 节与图 11](https://arxiv.org/html/2609.06396v2) · [作者代码](https://github.com/CosmosMind-ai/RSI-Harness)

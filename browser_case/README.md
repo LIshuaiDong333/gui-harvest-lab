@@ -10,6 +10,7 @@ Use Python 3.11 or later in a virtual environment, with Git available. The requi
 python -m pip install -r browser_case/requirements.txt
 python -m playwright install chromium
 python browser_case/replay.py --out replays/browser
+python browser_case/check_replay.py replays/browser/evidence.json
 ```
 
 An installed Chromium-family browser can also be supplied via `--browser /path/to/chrome`. The output directory must be empty. The case starts its own loopback-only server and records raw actions, screen-change fractions, splits, scores, gate decisions, and a representative before/after frame sequence. Browser version, font rasterization and operating system can affect pixel fractions. The published frames use an 820 × 510 viewport. The held-out tasks comprise nine executions across three records; each policy has the same three-step cap and sees the same per-record sequence of conditions.
